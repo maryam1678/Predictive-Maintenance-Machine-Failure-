@@ -4,7 +4,7 @@
 Predict machine failures before they occur using machine sensor data.
 
 ## Dataset
-AI4I 2020 Predictive Maintenance Dataset (Kaggle link)
+/kaggle/input/datasets/stephanmatzka/predictive-maintenance-dataset-ai4i-2020
 
 ## Models
 - Logistic Regression
@@ -13,3 +13,7 @@ AI4I 2020 Predictive Maintenance Dataset (Kaggle link)
 
 ## Results
 Accuracy: 96.75
+
+## Conclusion 
+
+The analysis shows that machine failures are related to operating conditions such as tool wear and torque. These factors can help identify machines that may be at higher risk of failure. The company can use this information to schedule maintenance earlier, reduce unexpected breakdowns, and improve machine reliability.
